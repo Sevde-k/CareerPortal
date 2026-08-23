@@ -241,3 +241,17 @@ This project was developed as a full-stack software development project to pract
 - Layered backend architecture
 - React component architecture
 - Frontend/backend communication 
+
+## Screenshots
+
+### Login Screen
+
+![Login Screen](screenshots/login.png)
+
+### Job Listings
+
+![Job Listings](screenshots/jobs.png)
+
+### Admin - Create New Job
+
+![Admin Create Job](screenshots/admin.png) 
